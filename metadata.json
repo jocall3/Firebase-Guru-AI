@@ -1,0 +1,5 @@
+{
+  "name": "Firebase Guru AI",
+  "description": "An intelligent Firebase developer assistant that helps you navigate, code, and debug using the Firebase JS SDK. Powered by Gemini with deep knowledge of Auth, Firestore, Realtime Database, and Cloud Storage.",
+  "requestFramePermissions": []
+}
